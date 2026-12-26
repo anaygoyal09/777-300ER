@@ -10,7 +10,7 @@ This **1:350-scale** model recreates the 777-300ER's shape as a CAD model that c
 
 - **Releases:** Download the latest `.f3d` file from the repository's Releases page. Each release contains a snapshot of the model.
 - **`777-300ER.f3d`:** An earlier Fusion project file included in the repository.
-- **`Dxf Files/`:** Two-dimensional geometry exported from the design.
+- **[`777-300ER.dxf`](Dxf%20Files/777-300ER.dxf):** Two-dimensional geometry exported from the design (AutoCAD 2004 DXF, 4.2 MB).
 
 ## Setup
 
